@@ -1,0 +1,7 @@
+[
+  {"id":"demo-1","title":"Zara erkek mont","brand":"Zara","size":"M","price":750},
+  {"id":"demo-2","title":"Erkek şişme mont","size":"M","price":1500},
+  {"id":"demo-3","title":"Erkek kışlık mont","size":"M","price":2200},
+  {"id":"demo-1","title":"Zara erkek mont","brand":"Zara","size":"M","price":750},
+  {"id":"demo-4","title":"Erkek kapüşonlu mont","size":"L","price":500}
+]
